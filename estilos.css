@@ -1,0 +1,93 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background-color: #3B0A00;
+    color: #FFFFFF;
+}
+
+/* LOGIN */
+.contenedor {
+    width: 300px;
+    margin: 100px auto;
+    text-align: center;
+    background: #2a0700;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #D4A373;
+}
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin: 10px 0;
+    border: none;
+    border-radius: 5px;
+}
+
+/* BOTONES */
+button {
+    padding: 10px 20px;
+    background-color: #C1121F;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+button:hover {
+    background-color: #a10f1a;
+}
+
+/* PANEL */
+#panel {
+    display: flex;
+}
+
+/* BARRA LATERAL */
+.sidebar {
+    width: 220px;
+    background-color: #2a0700;
+    color: white;
+    height: 100vh;
+    padding: 20px;
+    border-right: 2px solid #D4A373;
+}
+
+.sidebar h2 {
+    color: #D4A373;
+}
+
+.sidebar ul {
+    list-style: none;
+    padding: 0;
+}
+
+.sidebar li {
+    margin: 15px 0;
+    cursor: pointer;
+}
+
+.sidebar li:hover {
+    color: #D4A373;
+}
+
+/* CONTENIDO */
+.contenido {
+    padding: 20px;
+    flex: 1;
+}
+
+/* TARJETAS */
+.tarjetas {
+    display: flex;
+    gap: 10px;
+}
+
+.card {
+    background: #2a0700;
+    padding: 20px;
+    border-radius: 10px;
+    flex: 1;
+    text-align: center;
+    border: 1px solid #D4A373;
+}

@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Inventario de Bebidas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+    <!-- LOGIN -->
+    <div id="login" class="contenedor">
+        <h1>Iniciar Sesión</h1>
+        <p>Ingresa al sistema de inventario</p>
+
+        <input type="text" placeholder="Usuario">
+        <input type="password" placeholder="Contraseña">
+
+        <button onclick="entrar()">Ingresar</button>
+    </div>
+
+    <!-- PANEL PRINCIPAL -->
+    <div id="panel" style="display:none;">
+
+        <!-- BARRA LATERAL -->
+        <div class="sidebar">
+            <h2>Inventario</h2>
+            <ul>
+                <li onclick="mostrar('inicio')">Inicio</li>
+                <li onclick="mostrar('productos')">Productos</li>
+                <li onclick="mostrar('reportes')">Reportes</li>
+            </ul>
+        </div>
+
+        <!-- CONTENIDO -->
+        <div id="inicio">
+            <h1>Panel Principal</h1>
+            <p>Bienvenido al sistema de inventario</p>
+        </div>
+
+        <div id="productos" style="display:none;">
+            <h1>Productos</h1>
+            <p>Aquí se verán los productos registrados</p>
+            <h2>Agregar Producto</h2>
+
+            <input type="text" id="nombre" placeholder="Nombre del producto">
+            <input type="number" id="precio" placeholder="Precio">
+
+            <button onclick="agregarProducto()">Agregar</button>
+
+            <ul id="listaProductos"></ul>
+        </div>
+
+        <div id="reportes" style="display:none;">
+            <h1>Reportes</h1>
+            <p>Aquí se verán los reportes del sistema</p>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
